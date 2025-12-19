@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.top {
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  padding: 20px;
+  text-align: center;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  background: #020617;
+  padding: 10px;
+}
+
+.menu button {
+  background: #1e293b;
+  color: #e5e7eb;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background: #2563eb;
+}
+
+.content {
+  padding: 40px;
+  text-align: center;
+}
