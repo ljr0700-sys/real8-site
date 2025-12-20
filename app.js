@@ -1,10 +1,10 @@
-// Firebase Web SDK (CDN, 모듈 방식)
+// Firebase CDN 방식 (GitHub Pages 전용)
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
-// Firebase 설정
+// 🔑 Firebase 설정 (본인 프로젝트)
 const firebaseConfig = {
-  apiKey: "여기에_Firebase에서_복사한_apiKey",
+  apiKey: "AIzaSyDqQZGuhjjJwvnpsc3SxIYeVW6wLz4YBU",
   authDomain: "real8-site.firebaseapp.com",
   projectId: "real8-site",
   storageBucket: "real8-site.appspot.com",
@@ -17,5 +17,6 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
-// 연결 확인용
-console.log("Firebase 연결 OK", app.name);
+// 확인 로그
+console.log("🔥 Firebase 연결 성공", app.name);
+
